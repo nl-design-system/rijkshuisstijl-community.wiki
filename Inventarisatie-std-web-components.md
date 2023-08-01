@@ -264,6 +264,14 @@ Alert
 ## `std-img-card`
 ## `std-input-field`
 ## `std-kv-table`
+
+- web component met shadow DOM
+- vergelijkbaar met de data list component van Utrecht
+- de aanpak van slots voelt een beetje vergezocht: `key-0`, `value-0`, `key-${index}`, `value-${index}`. Je kunt niet gewoon child elements toevoegen met een hardcoded slot, je moet de index instellen.
+- rendering in de shadow DOM met een `<table>` met direct `<tr>` elementen, zonder column headers. Voelt alsof het misschien beter was geweest om een `<dl>`/`<dt>`/`<dd>` te gebruiken, maar uit user testing zou kunnen blijken dat screen reader gebruikers dit fijner vinden natuurlijk.
+- heeft ook nog een optie om een alert te tonen bij een key/value pair, maar die ben ik nog niet tegen gekomen "in het wild"
+- mijn indruk: API zou duidelijker zijn met een container element voor key/pairs, zoals `datalist`/`data-item`/`data-key`/`data-value`
+
 ## `std-link`
 
 - web component met shadow DOM
