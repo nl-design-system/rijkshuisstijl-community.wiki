@@ -16,6 +16,28 @@ Publieke websites waar deze web components worden gebruikt:
 
 ## `std-accordion-item`
 
+<img width="615" alt="Screenshot 2023-08-01 at 17 56 41" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/a02182eb-09dc-42c0-b07f-9c5183003bb8">
+
+- web component met shadow DOM
+- 😱 `aria-live="polite"` voor de expandable region
+- slot voor _header_
+- slot voor _content_
+- geen default slot
+- lijkt ook bruikbaar zonder `std-accordion`, als je de `single-open` optie niet nodig hebt.
+- `is-active="true"` state attribute. Aanwezig in de DOM, zodat je `std-accordion-item[is-active="true"]` kan doen. Qua naamgeving een beetje verwarrend met `std-accordion-item:active` misschien, kan ook _std-accordion-item[expanded]` zijn, een boolean attribute.
+- `is-scrollable="true"` attribute om scroll overflow behavior te krijgen bij teksten die langer zijn dan de hardcoded `max-height: 280px`. Het is waarschijnlijk handig om die height configurable te maken met een CSS custom property, en als die standaard niet is ingesteld dan is wellicht de DOM property niet nodig: je kunt het gewoon via CSS instellen.
+- icon positie is standaard aan het begin van de regel (goed qua toegankelijkheid voor gebruikers met kokervisie), maar het is instelbaar op einde van de regel met `icon-position="right"`. Dit wordt waarschijnlijk (en hopelijk) met name gebruikt in smalle containers, waardoor de icon in de buurt staat van het label.
+- `toggleAccordionItem` event, met `evt.detail.id` en `evt.detail.active`
+- er lijkt support te zijn voor nested accordions, maar nog niet uitgezocht wat het precies doet
+- er lijkt support te zijn voor een animation bij het uitklappen
+- er lijkt geen support te zijn voor `scrollIntoView` bij het uitklappen
+
+De `icon-position="right"` wordt bijvoorbeeld gebruikt bij checkbox groups:
+
+<img width="324" alt="Screenshot 2023-08-01 at 17 23 32" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/4b0931a0-8042-473f-b848-242f5df5dedb">
+
+
+
 ## `std-alert`
 
 - web component met shadow DOM
