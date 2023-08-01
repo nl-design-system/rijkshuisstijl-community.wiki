@@ -87,3 +87,15 @@ Alert
 ## `std-table`
 ## `std-tag`
 ## `std-text-block`
+
+---
+
+## `ion-badge`
+
+<img width="102" alt="Screenshot 2023-08-01 at 14 57 43" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/3808c4ed-7107-4cda-a309-b3d9f0d769d0">
+
+- De ionic counter badge wordt gebruikt op stelselcatalogus.nl
+- web component met shadow DOM
+- vergelijkbaar met 
+- aantal in de default _slot_
+- `role="img" aria-label="0 gegevens geselecteerd om te vergelijken"` voor toegankelijkheid, waarschijnlijk custom bedacht voor toegankelijk, de Ionic documentatie heeft het hier niet over
