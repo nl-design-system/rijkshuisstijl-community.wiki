@@ -61,6 +61,132 @@ Alert
 
 ## `std-filter`
 ## `std-footer`
+
+- web component met shadow DOM
+- vergelijkbaar met Utrecht page footer component
+- gebruikt `<footer>` element voor de juiste ARIA landmark
+- gebruikt een JSON configuratie om alle footer links te maken
+- links hebben een chevron of een external link icon
+
+```json
+[
+  {
+    "nameId": "footercat-Stelselbasisregistratie",
+    "name": "Menu",
+    "items": [
+      {
+        "href": "/home",
+        "isExternal": false,
+        "label": "Home",
+        "title": "Navigeer naar de home van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/products-selection",
+        "isExternal": false,
+        "label": "Datadiensten",
+        "title": "Navigeer naar de datadiensten van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/stories",
+        "isExternal": false,
+        "label": "Verhalen",
+        "title": "Navigeer naar de verhalen van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/about-system",
+        "isExternal": false,
+        "label": "Over het stelsel",
+        "title": "Navigeer naar informatie over wat Stelsel van Basisregistraties is."
+      },
+      {
+        "href": "/FAQ",
+        "isExternal": false,
+        "label": "Veelgestelde vragen",
+        "title": "Navigeer naar de veelgestelde vragen van Stelsel van Basisregistraties."
+      }
+    ]
+  },
+  {
+    "nameId": "footercat-aanbod",
+    "name": "Datadiensten",
+    "items": [
+      {
+        "href": "/products?categorie=service",
+        "isExternal": false,
+        "label": "Services",
+        "title": "Navigeer naar de services van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/products?categorie=proces",
+        "isExternal": false,
+        "label": "Processen",
+        "title": "Navigeer naar de processen van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/products?categorie=dataset",
+        "isExternal": false,
+        "label": "Datasets",
+        "title": "Navigeer naar de datasets van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/products?categorie=metadata",
+        "isExternal": false,
+        "label": "Metadata",
+        "title": "Navigeer naar de metadata van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/products?categorie=standaard",
+        "isExternal": false,
+        "label": "Standaarden",
+        "title": "Navigeer naar de standaarden van Stelsel van Basisregistraties."
+      }
+    ]
+  },
+  {
+    "nameId": "footercat-service",
+    "name": "Service",
+    "items": [
+      {
+        "href": "/contact",
+        "isExternal": false,
+        "label": "Contact",
+        "title": "Navigeer naar de contact van Stelsel van Basisregistraties."
+      }
+    ]
+  },
+  {
+    "nameId": "footercat-platforms",
+    "name": "Over deze site",
+    "items": [
+      {
+        "href": "/about",
+        "isExternal": false,
+        "label": "Over het platform",
+        "title": "Navigeer naar informatie over wat het Platform Stelsel van Basisregistraties is."
+      },
+      {
+        "href": "/toegankelijkheid",
+        "isExternal": false,
+        "label": "Toegankelijkheid",
+        "title": "Navigeer naar de toegankelijkheid van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/cookies",
+        "isExternal": false,
+        "label": "Cookies",
+        "title": "Navigeer naar de cookies van Stelsel van Basisregistraties."
+      },
+      {
+        "href": "/sitemap",
+        "isExternal": false,
+        "label": "Sitemap",
+        "title": "Navigeer naar de sitemap van Stelsel van Basisregistraties."
+      }
+    ]
+  }
+]
+```
+
 ## `std-hamburger-menu`
 ## `std-header`
 ## `std-horizontal-menu`
@@ -110,3 +236,13 @@ Er is geen _badge list_ component zoals bij Utrecht, de CSS daarvoor is nu onder
 - vergelijkbaar met 
 - aantal in de default _slot_
 - `role="img" aria-label="0 gegevens geselecteerd om te vergelijken"` voor toegankelijkheid, waarschijnlijk custom bedacht voor toegankelijk, de Ionic documentatie heeft het hier niet over
+
+---
+
+## Heading 1 - 6
+
+Zijn niet beschikbaar als web component, worden gewoon als `<h1>`-`<h6>` gebruikt met global styles.
+
+## Paragraph
+
+Niet beschikbaar als web component, wordt gewoon als `<p>` gebruikt met global styles
