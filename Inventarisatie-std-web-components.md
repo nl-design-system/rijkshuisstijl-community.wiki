@@ -86,6 +86,16 @@ Alert
 ## `std-sub-navigation`
 ## `std-table`
 ## `std-tag`
+
+<img width="142" alt="Screenshot 2023-08-01 at 15 18 28" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/73f1d27b-2197-49a5-993b-305e9c8b56f7">
+
+- web component met shadow DOM
+- vergelijkbaar met de data badge component van utrecht
+
+<img width="312" alt="Screenshot 2023-08-01 at 15 22 33" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/7f606ddf-c03c-4b0d-8c81-10635029e512">
+
+Er is geen _badge list_ component zoals bij Utrecht, de CSS daarvoor is nu onderdeel van de card component.
+
 ## `std-text-block`
 
 ---
