@@ -32,13 +32,25 @@ Publieke websites waar deze web components worden gebruikt:
 
 ## `std-button`
 
+primary button
+
+<img width="237" alt="Screenshot 2023-08-01 at 15 51 18" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/3a44ba11-42c7-4168-952f-44040db73166">
+
+secondary button
+
+<img width="198" alt="Screenshot 2023-08-01 at 15 51 30" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/676561e2-bcae-450a-8bbb-75e8cbd518d6">
+
+tertiary button
+
+<img width="225" alt="Screenshot 2023-08-01 at 15 51 12" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/364d889a-f3af-4bd9-9e46-a7c2a02f1b8f">
+
 - web component met Shadow DOM
 - gebruikt intern een `<button>` element
 - default _slot_ voor tekst label
 - heeft geen icon _slot_, maar een property icon properties die `<std-icon>` elementen maakt. Niet mogelijk om met dezelfde layout een ander custom icon element te gebruiken.
-- `type="primary"`: primary action button van Utrecht:  <img width="198" alt="Screenshot 2023-08-01 at 15 51 30" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/405b2e31-fc3f-4e64-8e99-cba0c2e53c37">
-- `type="secondary"`: secondary action button van Utrecht <img width="198" alt="Screenshot 2023-08-01 at 15 51 30" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/676561e2-bcae-450a-8bbb-75e8cbd518d6">
-- `type="tertiary"`: heeft niet echt een equivalent bij Utrecht, het lijkt anders te zijn dan de _subtle button_ daar: <img width="225" alt="Screenshot 2023-08-01 at 15 51 12" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/364d889a-f3af-4bd9-9e46-a7c2a02f1b8f">
+- `type="primary"`: primary action button van Utrecht:
+- `type="secondary"`: secondary action button van Utrecht 
+- `type="tertiary"`: heeft niet echt een equivalent bij Utrecht, het lijkt anders te zijn dan de _subtle button_ daar: 
 - `icon-left` property en `icon-right` property, bijvoorbeeld: `icon-right="chevron-right-white"` of `icon-left="chevron-left-white"`
 - heeft hover effect (transformX -2px) en een box shadow, dat zijn design tokens die de component van Utrecht niet ondersteunt
 - event: `buttonClicked`
