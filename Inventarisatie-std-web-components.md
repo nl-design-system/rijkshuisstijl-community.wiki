@@ -29,7 +29,33 @@ Publieke websites waar deze web components worden gebruikt:
 - hardcoded `alt` met `"Logo: Rijksoverheid"` in het Nederlands
 
 ## `std-breadcrumbs`
+
 ## `std-button`
+
+- web component met Shadow DOM
+- gebruikt intern een `<button>` element
+- default _slot_ voor tekst label
+- heeft geen icon _slot_, maar een property icon properties die `<std-icon>` elementen maakt. Niet mogelijk om met dezelfde layout een ander custom icon element te gebruiken.
+- `type="primary"`: primary action button van Utrecht:  <img width="198" alt="Screenshot 2023-08-01 at 15 51 30" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/405b2e31-fc3f-4e64-8e99-cba0c2e53c37">
+- `type="secondary"`: secondary action button van Utrecht <img width="198" alt="Screenshot 2023-08-01 at 15 51 30" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/676561e2-bcae-450a-8bbb-75e8cbd518d6">
+- `type="tertiary"`: heeft niet echt een equivalent bij Utrecht, het lijkt anders te zijn dan de _subtle button_ daar: <img width="225" alt="Screenshot 2023-08-01 at 15 51 12" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/364d889a-f3af-4bd9-9e46-a7c2a02f1b8f">
+- `icon-left` property en `icon-right` property, bijvoorbeeld: `icon-right="chevron-right-white"` of `icon-left="chevron-left-white"`
+- heeft hover effect (transformX -2px) en een box shadow, dat zijn design tokens die de component van Utrecht niet ondersteunt
+- event: `buttonClicked`
+- `disabled` property
+- `expanded` property voor `aria-expanded`
+- `description` property voor een _visually hidden_ beschrijving. Werkt intern met `aria-describedby`, maar je kunt niet descriptions buiten de button koppelen. Bijvoorbeeld een alinea met small print. Als workaround kun je de tekst zowel in de `description` attribute als in de print. Voor strings werkt dat, maar voor teksten met meerdere alinea's wordt het al lastiger om er een string van te maken.
+- niet voor alle belangrijke ARIA properties zijn mogelijkheden, bijvoorbeeld:
+  - `aria-describedby` niet, maar er is een workaroudn
+  - `aria-controls` niet
+  - `aria-pressed` niet
+  - `aria-haspopup` niet
+
+Button as link
+
+- de `<std-button>` wordt in de single page app ook gebruikt als link tussen pagina's, dat is een toegankelijkheids-probleem: links moeten `role="link"` hebben, liefst door gewoon `<a>` te gebruiken
+- de Utrecht component _link that looks like a button_ voorziet in die noodzaak
+
 ## `std-card`
 ## `std-carousel`
 ## `std-checkbox-multiselect`
