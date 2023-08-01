@@ -21,6 +21,13 @@ Publieke websites waar deze web components worden gebruikt:
 - geen speciale `aria-live` support, als je `<std-alert aria-live="true">` zou doen dan wordt ook de button label voorgelezen bijvoorbeeld
 
 ## `std-banner`
+
+- Web component met Shadow DOM
+- embleem van Rijksoverheid logo, geen support voor tekst naast het logo
+- `<img>` met externe SVG, geen support voor CSS variables of dark mode dus
+- responsive op basis van viewport media queries
+- hardcoded `alt` met `"Logo: Rijksoverheid"` in het Nederlands
+
 ## `std-breadcrumbs`
 ## `std-button`
 ## `std-card`
