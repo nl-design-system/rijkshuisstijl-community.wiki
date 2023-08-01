@@ -4,8 +4,18 @@ Publieke websites waar deze web components worden gebruikt:
 - https://stelselvanbasisregistraties.nl/
 - https://opendata.stelselcatalogus.nl/
 
-## `std-accordion-item`
 ## `std-accordion`
+
+<img width="377" alt="Screenshot 2023-08-01 at 16 52 47" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/e2356350-e7bc-4586-8f76-3adedf3e8172">
+
+😱 er staat `aria-live="polite"` op de _hele accordion_ in de shadow DOM, waardoor alles wordt voorgelezen, ook van accordion items waar je niet bent
+
+- web component met shadow DOM
+- `single-open="true"` property, die in een `itemToggledHandler` ervoor zorgt dat alleen de `accordion-item` die is "getoggled" op `is-active="true"` staat.
+- er wordt zowel `open` als `active` gebruikt als term voor expanded accordion items, misschien kan dat `expanded` zijn net als in `aria-expanded`?
+
+## `std-accordion-item`
+
 ## `std-alert`
 
 - web component met shadow DOM
