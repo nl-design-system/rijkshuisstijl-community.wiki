@@ -69,6 +69,16 @@ Alert
 ## `std-input-field`
 ## `std-kv-table`
 ## `std-link`
+
+- web component met shadow DOM
+- vergelijkbaar met de _link_ component van Utrecht
+- event voor `clickExternalLink` en `clickInternalLink`, waarschijnlijk voor user statistics verzamelen
+- heeft "gewoon" een `href` property en een `target` property
+- heeft een `skip="true"` property om een skip link te maken. Utrecht heeft hiervoor een losse component, de _skip link_
+- stelselcatalogus.nl lijkt deze skip link versie niet te gebruiken, maar een custom implementatie: `<button _ngcontent-jgy-c18="" aria-label="Overslaan navigatie">Overslaan navigatie</button>`
+- `aria-label` wordt gekopieerd van de host element naar de `<a>` in de shadow DOM, wat wel betekent dat er een `aria-label` staat op een element dat niet de juiste role heeft (`std-link`). Misschien kan de label property een andere naam krijgen.
+- `type="external"` bepaalt of het een externe link is. In HTML kan dat met `rel="external"`. Externe links krijgen zo'n icoontje erbij, met `iconPosition` kun je 'm `right` of `left` zetten. In NL Design System zou ik ook graag logical properties supporten, `start` en `end`.
+
 ## `std-pagination`
 ## `std-popup`
 ## `std-radio-button-group`
