@@ -269,8 +269,18 @@ Alert
 - vergelijkbaar met de data list component van Utrecht
 - de aanpak van slots voelt een beetje vergezocht: `key-0`, `value-0`, `key-${index}`, `value-${index}`. Je kunt niet gewoon child elements toevoegen met een hardcoded slot, je moet de index instellen.
 - rendering in de shadow DOM met een `<table>` met direct `<tr>` elementen, zonder column headers. Voelt alsof het misschien beter was geweest om een `<dl>`/`<dt>`/`<dd>` te gebruiken, maar uit user testing zou kunnen blijken dat screen reader gebruikers dit fijner vinden natuurlijk.
-- heeft ook nog een optie om een alert te tonen bij een key/value pair, maar die ben ik nog niet tegen gekomen "in het wild"
 - mijn indruk: API zou duidelijker zijn met een container element voor key/pairs, zoals `datalist`/`data-item`/`data-key`/`data-value`
+
+Heeft ook nog een optie om een alert te tonen bij een key/value pair:
+
+not expanded:
+
+<img width="627" alt="Screenshot 2023-08-01 at 20 37 03" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/1ec33bd5-9c43-4844-a512-5f59110869b8">
+
+expanded:
+
+<img width="620" alt="Screenshot 2023-08-01 at 20 37 13" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/a448e07a-2223-4536-8666-5cc7c02b9cf2">
+
 
 ## `std-link`
 
