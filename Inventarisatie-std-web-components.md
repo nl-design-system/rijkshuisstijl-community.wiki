@@ -91,6 +91,7 @@ Alert
 
 - web component met shadow DOM
 - vergelijkbaar met de data badge component van utrecht
+- achtergrondkleur is niet instelbaar
 
 <img width="312" alt="Screenshot 2023-08-01 at 15 22 33" src="https://github.com/nl-design-system/rijkshuisstijl-community/assets/30694/7f606ddf-c03c-4b0d-8c81-10635029e512">
 
