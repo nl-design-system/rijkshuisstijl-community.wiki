@@ -71,6 +71,14 @@
 - navigatie is sticky, erg handig!
 - `<nav>` staat binnen `<main>`, maar ik dacht dat je ARIA landmarks niet moet nesten op deze manier 🤔
 
+## Tag
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/tag.html
+- Vergelijkbaar met Data badge component bij Utrecht
+- ondersteunt een `<p>` element voor rendering, dat maakt nesting van een tag binnen een ander `<p>` onmogelijk
+- geen badge list component die vergelijkbaar is met die van Utrecht, om meerdere badges op één regel te tonen met gewenste padding/line-height
+- 6 x 3 varianten waarin je eigen kleuren kan kiezen op basis van een class name, 6 kleuren als optie met 3 tinten per kleur (`dark`, `medium` en `light`)
+
 ## Algemeen
 
 - gebruikt nog geen logical CSS properties (werkt niet automatisch voor right-to-left vertaling)
