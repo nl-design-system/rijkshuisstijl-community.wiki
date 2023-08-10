@@ -22,6 +22,55 @@
 - https://minvws.github.io/nl-rdo-manon/documentation/components/button-dropdown.html
 - implementatie is nog niet optimaal qua toegankelijkheid, gebruikt bijvoorbeeld `aria-haspopup="menu"` zonder dat er een `menu` role element uitklapt, het is op dit moment nog een list met links
 
+## link
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/link.html
+- vergelijkbaar met Utrecht link component
+
+## logo
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/logo.html
+- vergelijkbaar met Utrecht logo component
+
+## Icon
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/icons.html
+- vergelijkbaar met Utrecht icon component
+
+## Iconset
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/iconset-add.html
+- handige documentatie om een eigen iconset te maken met class names
+- lijkt gemaakt te zijn om alleen te werken met Unicode characters, voor icon fonts.
+- NL Design System verkiest SVG boven icon fonts, maar daar over ontbreekt nog documentatie
+- misschien vergelijkbaar met de GemeentenIconen.nl / Utrecht iconset scripts om automatisch icon web components te genereren?
+
+## Definition list
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/description-list.html
+- vergelijkbaar met Utrecht data list component
+
+## Afbeelding
+
+### Cover afbeelding
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/image-cover.html
+- bestaat denk ik nog niet in NL Design System, maar misschien heeft Den Haag wel iets vergelijkbaars intern. Interessant!
+- gebruikt niet `<figure>` — ben benieuwd naar de gedachte daarachter
+
+## Taalselectie
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/language-selector.html
+- vergelijkbaar met de alternate language navigation component van Den Haag
+
+## Zijmenu
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/side-menu.html
+- gemeente Utrecht en Den Haag doen navigatie anders, gemeente Amsterdam en RIVM hebben deze component denk ik ook
+- vergelijkbaar met de navigatie sidebar van nldesignsystem.nl, zeker wat betreft expand/collapse button
+- navigatie is sticky, erg handig!
+- `<nav>` staat binnen `<main>`, maar ik dacht dat je ARIA landmarks niet moet nesten op deze manier 🤔
+
 ## Algemeen
 
 - gebruikt nog geen logical CSS properties (werkt niet automatisch voor right-to-left vertaling)
