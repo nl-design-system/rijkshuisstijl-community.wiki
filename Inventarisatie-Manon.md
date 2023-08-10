@@ -172,6 +172,58 @@
 - https://minvws.github.io/nl-rdo-manon/documentation/components/table.html
 - vergelijkbaar met table component van Utrecht
 
+## Invoerveld
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input.html
+- vergelijkbaar met _form field_ en _textbox_ componenten van Utrecht
+
+## Email
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-email.html
+- vergelijkbaar met Utrecht textbox component, e-mail variant
+- heeft behalve `type="email"` niet speciale code, documentatie of voorbeelden, zoals autocomplete of ligatures uitzetten
+
+## Date input
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-date.html
+- `<input type="date">`, niet een custom date picker
+
+## Radio-selecteerknop
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-radio.html
+- vergelijkbaar met _form field radio button_ en _radio button_ componenten bij Utrecht
+- geen custom design tokens voor instellen huisstijl
+
+## File
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-file.html
+- `<input type="file">`, niet een custom file upload component met bijvoorbeeld een drop area of en overzicht van toegevoegde bestanden
+
+## Selectievak
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/checkbox.html
+- vergelijkbaar met _form field checkbox_ en _checkbox_ componenten van Utrecht
+- geen customizations voor huisstijl
+
+## Tekstveld
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-textarea.html
+- vergelijkbaar met _form field_ en _textarea_ component van Utrecht
+- adviseert description in een _placeholder_ te zetten 🤔
+
+## Fieldset
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-fieldset.html
+- vergelijkbaar met _fieldset_ en _fieldset legend_ componenten bij Utrecht
+- niet een extra `<div>` er omheen voor styling doeleinden
+
+## Password
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/form-input-password.html
+- gebruikt een `title` attribute voor een beschrijving van regels voor het wachtwoord 🤔
+- gebruikt een `pattern` voor client side validatie
+- geen `autocomplete`
+
 ## Algemeen
 
 - gebruikt nog geen logical CSS properties (werkt niet automatisch voor right-to-left vertaling)
