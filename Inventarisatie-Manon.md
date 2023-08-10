@@ -79,6 +79,99 @@
 - geen badge list component die vergelijkbaar is met die van Utrecht, om meerdere badges op één regel te tonen met gewenste padding/line-height
 - 6 x 3 varianten waarin je eigen kleuren kan kiezen op basis van een class name, 6 kleuren als optie met 3 tinten per kleur (`dark`, `medium` en `light`)
 
+## Pagination
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/pagination.html
+- vergelijkbaar met Pagination component bij Utrecht
+
+## Notificatie-teller
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/message-counter.html
+- vergelijkbaar met de counter badge component van Utrecht
+- `<span class="message-counter" aria-label="Nieuwe berichten">12.830</span>` lijkt me niet toegankelijk, want dan wordt het nummer niet meer genoemd 🤔
+
+
+## Notificaties
+
+### Foutmelding
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/notification-error.html
+- alert/spotlight section in 't rood
+- vergelijkbaar met Utrecht alert component, type=error
+- vergelijkbaar met de Utrecht form-field-description / error component, want deze component wordt ook in formulieren gebruikt
+- voorbeeld van een tabelrij die een foutmelding is — interssant!
+
+### Waarschuwing
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/notification-warning.html
+- alert/spotlight section in oranje
+- vergelijkbaar met Utrecht alert component, type=warning
+- vergelijkbaar met Utrecht spotlight section component, type=warning
+- vergelijkbaar met de Utrecht form-field-description, maar die heeft geen warning variant. Waarschijnlijk zou je daar een spotlight section binnen een form field description plaatsen
+
+### Bevestiging
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/notification-confirmation.html
+- alert/spotlight section in 't groen
+
+### Toelichting
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/notification-explanation.html
+- alert/spotlight section in 't blauw
+
+### Systeembericht
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/notification-system-message.html
+- ik weet niet of er een vergelijkbare component is binnen de NL Design System community
+- lijkt wel op alert/spotlight section in het grijs, net als de default kleur van Utrecht
+
+## Kruimelpad 
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/breadcrumb-bar.html
+- Vergelijkbaar met Utrecht breadcrumb navigation component
+
+## Kaart / Card
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/card.html
+- geen landkaart dus
+
+
+## Inklapbaar
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/collapsible.html
+- Container element waarbij automatisch een dropdown button wordt gemaakt om de inhoud uit te klappen
+- Zou waarschijnlijk ideaal zijn als web component
+- Niet vergelijkbaar met `<details>`/`<summary>`
+
+## Accordion
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/accordion.html
+- vergelijkbaar met accordion component van Utrecht
+
+## Tegelweergave
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/tiles.html
+- een soort card grid
+
+## Paragraaf
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/paragraph.html
+- vergelijkbaar met Utrecht paragraph component
+- `lead` variant van Utrecht lijkt vergelijkbaar met "Benadrukte weergave" `<p class="emphasized">` https://minvws.github.io/nl-rdo-manon/documentation/components/emphasized.html 
+- `small` variant van Utrecht lijkt vergelijkbaar met "Subtielere weergave" `<p class="de-emphasized">` https://minvws.github.io/nl-rdo-manon/documentation/components/de-emphasized.html
+- nota bene variant, ik weet niet zo goed hoe ik deze moet plaatsen... ik moest in eerste instantie denken aan `<p><strong>Let op:</strong>...</p>` maar dit is wat anders https://minvws.github.io/nl-rdo-manon/documentation/components/nota-bene.html
+
+## Titel
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/headings.html
+- vergelijkbaar met heading 1 - heading 6 components van Utrecht
+- heeft uitleg voor design token aliasing, maakt niet gebruik van fallback CSS variables voor common tokens voor alle heading levels
+
+## Table
+
+- https://minvws.github.io/nl-rdo-manon/documentation/components/table.html
+- vergelijkbaar met table component van Utrecht
+
 ## Algemeen
 
 - gebruikt nog geen logical CSS properties (werkt niet automatisch voor right-to-left vertaling)
