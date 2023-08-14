@@ -4,7 +4,7 @@ Gecheckt in versie `assets/bold/bldc-components/2.42.3/dist`
 
 ## `bldc-backdrop`
 - Waarschijnlijk vergelijkbaar met Utrecht backdrop component
-- heeft standaard `6px` blur effect
+- heeft standaard `6px` blur effect met [de CSS `backdrop-filter: blur(6px)`](https://developer.mozilla.org/en-US/docs/Web/CSS/backdrop-filter)
 - web component zonder shadow root
 - CSS animation voor backdrop fade in
 - A11y: geen rekening gehouden met `prefers-reduced-motion`
