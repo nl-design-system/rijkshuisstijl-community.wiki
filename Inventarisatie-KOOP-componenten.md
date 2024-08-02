@@ -1,0 +1,8 @@
+- [Accordion](https://componenten.overheid.nl/components/detail/accordion--default.html) = [Accordion](https://nldesignsystem.nl/accordion)
+- [Actieblok](https://componenten.overheid.nl/components/detail/actionblock.html) = ?
+- [Address](https://componenten.overheid.nl/components/detail/address.html) = [Address](https://github.com/frameless/gemeentevoorbeeld.nl/blob/main/packages/next-templates/src/components/Address.tsx)
+- [A-Z lijst](https://componenten.overheid.nl/components/detail/az.html) = [Index character navigation](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-index-char-nav--docs)
+- [Alert](https://componenten.overheid.nl/components/detail/alert--default.html) = not quite de [Alert](https://nldesignsystem.nl/alert) van NL Design System. Het is meer een banner, zoals [Preview Alert](https://github.com/frameless/strapi/blob/ec6a1c696b7b1f79d3b99f4c932570ff14fe463d/packages/ui/src/components/PreviewAlert/index.tsx#L17)
+- [Footer](https://componenten.overheid.nl/components/detail/footer.html) = - [Page footer](https://nldesignsystem.nl/page-footer) + [Column layout](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-column-layout--docs) + [Link list](https://nldesignsystem.nl/link-list)
+- [Row component](https://componenten.overheid.nl/components/detail/row.html) = [Heading group](https://nldesignsystem.nl/heading-group/) + [Pre-heading](https://nldesignsystem.nl/pre-heading/)
+- [Row heading](https://componenten.overheid.nl/components/detail/row-heading.html) = ["Inline" heading group](https://github.com/nl-design-system/documentatie/blob/main/src/components/InlineHeadingGroup.tsx#L9)
