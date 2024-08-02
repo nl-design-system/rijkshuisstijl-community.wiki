@@ -130,6 +130,10 @@ Formulier componenten:
 - [Select custom](https://componenten.overheid.nl/components/detail/select-custom--default.html) = [Select](https://nldesignsystem.nl/select/)
 - [Select multi](https://componenten.overheid.nl/components/detail/select-multi--default.html) = TODO
 - [Geselecteerde filters](https://componenten.overheid.nl/components/detail/selectedfilters.html) = [Heading](https://nldesignsystem.nl/heading/) + [Badge list](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-badge-list--docs) + [Data badge](https://nldesignsystem.nl/data-badge/) + [Action group](https://nldesignsystem.nl/action-group) + [Link](https://nldesignsystem.nl/link/)
+- [Subselection](https://componenten.overheid.nl/components/detail/subselection--default.html) = Data badge + Subtle button + Dialog + Checkbox group + Radio group + Action group + Button
+- [Textarea](https://componenten.overheid.nl/components/detail/textarea--default.html) = [Textarea](https://nldesignsystem.nl/textarea/)
+- [Timepicker](https://componenten.overheid.nl/components/detail/timepicker.html) = TODO
+- [Tooltip](https://componenten.overheid.nl/components/detail/tooltip--default.html) = discouraged
 
 Pagina componenten:
 
