@@ -1,3 +1,5 @@
+Componenten:
+
 - [Accordion](https://componenten.overheid.nl/components/detail/accordion--default.html) = [Accordion](https://nldesignsystem.nl/accordion)
 - [Actieblok](https://componenten.overheid.nl/components/detail/actionblock.html) = ?
 - [Address](https://componenten.overheid.nl/components/detail/address.html) = [Address](https://github.com/frameless/gemeentevoorbeeld.nl/blob/main/packages/next-templates/src/components/Address.tsx)
@@ -65,5 +67,80 @@
   - [Upper alpha](https://componenten.overheid.nl/components/detail/list--upper-alpha.html) = ?
   - [Upper roman](https://componenten.overheid.nl/components/detail/list--upper-roman.html) = ?
   - [Custom](https://componenten.overheid.nl/components/detail/list--custom.html) = uniek! TODO
+  - [Ol container](https://componenten.overheid.nl/components/detail/list--ol-container.html) = ?
+  - [Actielist](https://componenten.overheid.nl/components/detail/list--action.html) = [Actions](https://nl-design-system.github.io/denhaag/?path=/docs/react-actions-action--docs)
+  - [Themas](https://componenten.overheid.nl/components/detail/list--themas.html) = ?
+  - [Tabs](https://componenten.overheid.nl/components/detail/list--tabs.html) = TODO: Tabs navigation
+  - [Icoons](https://componenten.overheid.nl/components/detail/list--icons.html) = [Link list](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-link-list--docs) met custom icon: `icon={<MyIcon/>}`
+  - [Check](https://componenten.overheid.nl/components/detail/list--check.html) = [Task list](https://github.com/orgs/nl-design-system/discussions/295)
+- [Loader](https://componenten.overheid.nl/components/detail/loader--default.html) = [Spinner](https://github.com/orgs/nl-design-system/discussions?discussions_q=is%3Aopen+spinner)
+- [Logo](https://componenten.overheid.nl/components/detail/logo.html) = [Logo](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-logo--docs)
+- [Modal](https://componenten.overheid.nl/components/detail/modal--default.html) = [Modal dialog](https://nldesignsystem.nl/modal-dialog/)
+- [Modal sidebar](https://componenten.overheid.nl/components/detail/modal-sidebar--default.html) = [Drawer](https://nldesignsystem.nl/drawer/)
+- [Sidebar](https://componenten.overheid.nl/components/detail/nav--nav.html) = [Side navigation](https://nldesignsystem.nl/side-navigation/)
+- [Navigatie chapter](https://componenten.overheid.nl/components/detail/nav-chapter.html) = TODO
+- [Notification](https://componenten.overheid.nl/components/detail/notification.html) = TODO
+- [Open Layers](https://componenten.overheid.nl/components/detail/ol-popup.html) = ?
+- [Page actions](https://componenten.overheid.nl/components/detail/pageactions.html) = ?
+- [Pagination](https://componenten.overheid.nl/components/detail/pagination.html) = [Pagination](https://nldesignsystem.nl/pagination/)
+- [Picture](https://componenten.overheid.nl/components/detail/picture.html) = TODO. Waarschijnlijk variant op [Image](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-image--docs)
+- [Pre](https://componenten.overheid.nl/components/detail/pre.html) = [Code block](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-code-block--docs)
+- [Profiel knop](https://componenten.overheid.nl/components/detail/profile--ingelogd.html) = ?
+- [Reacties](https://componenten.overheid.nl/components/detail/reacties.html) = ?
+- [Relevances](https://componenten.overheid.nl/components/detail/relevances.html) = ?
+- [Resultlist](https://componenten.overheid.nl/components/detail/resultlist--default.html) = ?
+- [Selectfilterbar](https://componenten.overheid.nl/components/detail/selectedfilterbar.html) = ?
+- [Skiplinks](https://componenten.overheid.nl/components/detail/skiplinks.html) = [Skip link](https://nldesignsystem.nl/skip-link/)
+- [Pagina sorteren](https://componenten.overheid.nl/components/detail/sort--default.html) = ?
+- [Bronlijst](https://componenten.overheid.nl/components/detail/sources-list.html) = ?
+- [Stappen](https://componenten.overheid.nl/components/detail/steps--default.html) = ?
+- [Sub](https://componenten.overheid.nl/components/detail/sub-sup.html) = ?
+- [Sup](https://componenten.overheid.nl/components/detail/sub-sup.html) = ?
+- [Tabel](https://componenten.overheid.nl/components/detail/table--default.html) = [Table](https://nldesignsystem.nl/componenten/#utrecht-accordion:R1lmhralaqh:-button)
+- [Tabel container](https://componenten.overheid.nl/components/detail/table-container--default.html) = [Table that shows in dialog](https://nl-design-system.github.io/utrecht/storybook-css/?path=/story/css-table--table-dialog)
+- [Tabs](https://componenten.overheid.nl/components/detail/tabs--default.html) = [Tabs](https://nldesignsystem.nl/tabs/)
+- [Tekst](https://componenten.overheid.nl/components/detail/text.html) = [Paragraph](https://nldesignsystem.nl/paragraph/) + ins + del + [Emphasis](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-emphasis--docs) + [Strong](https://nldesignsystem.nl/strong/) + [Mark](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-mark--docs) + Muted ? + [Link](https://nldesignsystem.nl/link/)
+- [Themablok](https://componenten.overheid.nl/components/detail/themeblock--default.html) = ?
+- [Themalijst](https://componenten.overheid.nl/components/detail/themelist.html) = ?
+- [Toolbar](https://componenten.overheid.nl/components/detail/toolbar.html) = TODO: Toolbar - in ontwikkeling bij Utrecht en in Figma
+- [Topbar](https://componenten.overheid.nl/components/detail/topbar.html) = [Navigation bar](https://nldesignsystem.nl/navigation-bar/)
+- [Treeview](https://componenten.overheid.nl/components/detail/treeview.html) = TODO
+- [Video](https://componenten.overheid.nl/components/detail/video.html) = [Video](https://nldesignsystem.nl/video/)
+- [Well](https://componenten.overheid.nl/components/detail/well--default.html) = [Spotlight section](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-spotlight-section--docs)?
+
+Formulier componenten:
+
+- [Date selection](https://componenten.overheid.nl/components/detail/date-selection.html) = [Form field](https://nldesignsystem.nl/form-field/) + [Select](https://nldesignsystem.nl/select/)?
+- Date picker
+  - [Default](https://componenten.overheid.nl/components/detail/datepicker--default.html) = [Date picker](https://github.com/orgs/nl-design-system/discussions/272)
+  - [Range](https://componenten.overheid.nl/components/detail/datepicker--range.html) = twee date inputs? Misschien is met [Fieldset](https://nldesignsystem.nl/fieldset/) beter eigenlijk?
+  - [Custom years](https://componenten.overheid.nl/components/detail/datepicker--custom-years.html) = variant op date input. Misschien goed idee om te opperen in de [GitHub Discussion over Date Picker](https://github.com/orgs/nl-design-system/discussions/272).
+  - [Today](https://componenten.overheid.nl/components/detail/datepicker--today.html) = TODO
+- [Actieve filter](https://componenten.overheid.nl/components/detail/form-selectedfilter.html) = TODO: [Date badge](https://nldesignsystem.nl/data-badge/) as a button
+- [Input autocomplete](https://componenten.overheid.nl/components/detail/input-autocomplete--default.html) = [Combobox](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-combobox--docs)
+- [Input checkbox](https://componenten.overheid.nl/components/detail/input-checkbox--default.html) = [Form field checkbox option](https://nldesignsystem.nl/form-field-checkbox-option/)
+- [Input file](https://componenten.overheid.nl/components/detail/input-file--default.html) = [File input](https://nldesignsystem.nl/file-input/)
+- [Input group](https://componenten.overheid.nl/components/detail/input-group.html) = [Switch](https://nldesignsystem.nl/switch/)?
+- [Input Inputsubmit](https://componenten.overheid.nl/components/detail/input-inputsubmit--default.html) = [Button](https://nldesignsystem.nl/button/) met `type="submit"`?
+- [CAPTCHA](https://componenten.overheid.nl/components/detail/input-mathcaptcha--default.html) = TODO
+- [Input radio](https://componenten.overheid.nl/components/detail/input-radio--default.html) = [Radio group](https://nldesignsystem.nl/radio-group/)
+- [Input text](https://componenten.overheid.nl/components/detail/input-text--default.html) = [Text input](https://nldesignsystem.nl/text-input/)
+- [Verwijder element](https://componenten.overheid.nl/components/detail/remove-element.html) = ?
+- [Select](https://componenten.overheid.nl/components/detail/select.html) = [Select](https://nldesignsystem.nl/select/)
+- [Select custom](https://componenten.overheid.nl/components/detail/select-custom--default.html) = [Select](https://nldesignsystem.nl/select/)
+- [Select multi](https://componenten.overheid.nl/components/detail/select-multi--default.html) = TODO
+- [Geselecteerde filters](https://componenten.overheid.nl/components/detail/selectedfilters.html) = [Heading](https://nldesignsystem.nl/heading/) + [Badge list](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-badge-list--docs) + [Data badge](https://nldesignsystem.nl/data-badge/) + [Action group](https://nldesignsystem.nl/action-group) + [Link](https://nldesignsystem.nl/link/)
+
+Pagina componenten:
+
+- [Breadcrumb](https://componenten.overheid.nl/components/detail/breadcrumb.html) = [Breadcrumb navigation](https://nldesignsystem.nl/breadcrumb-navigation/)
+- [Columns](https://componenten.overheid.nl/components/detail/columns.html) = [Grid](https://designsystem.amsterdam/?path=/docs/components-layout-grid--docs)?
+- [Container](https://componenten.overheid.nl/components/detail/container.html) = ?
+- [Disclaimer](https://componenten.overheid.nl/components/detail/disclaimer.html) = [Spotlight section](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-spotlight-section--docs) + [Small print paragraph](https://nl-design-system.github.io/utrecht/storybook-css/?path=/story/css-paragraph--small-print)?
+- [Footer](https://componenten.overheid.nl/components/detail/footer.html) = [Page footer](https://nldesignsystem.nl/page-footer/) + [Column layout](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-column-layout--docs) + [Link list](https://nldesignsystem.nl/link-list/)
+- [Header](https://componenten.overheid.nl/components/detail/header--default.html) = [Page header](https://nldesignsystem.nl/page-header/) + Logo + Navigation bar
+- [Prefooter](https://componenten.overheid.nl/components/detail/prefooter.html) = [Page footer](https://nldesignsystem.nl/page-footer/) + [Column layout](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-column-layout--docs)?
 - [Row component](https://componenten.overheid.nl/components/detail/row.html) = [Heading group](https://nldesignsystem.nl/heading-group/) + [Pre-heading](https://nldesignsystem.nl/pre-heading/)
 - [Row heading](https://componenten.overheid.nl/components/detail/row-heading.html) = ["Inline" heading group](https://github.com/nl-design-system/documentatie/blob/main/src/components/InlineHeadingGroup.tsx#L9)
+- [Sticky sidebar](https://componenten.overheid.nl/components/detail/sticky-sidebar.html) = TODO
+- [Verschilmarkering switcher](https://componenten.overheid.nl/components/detail/verschilmarkering-switcher.html) = ?
