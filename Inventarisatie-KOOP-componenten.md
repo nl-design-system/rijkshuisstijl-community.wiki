@@ -3,6 +3,67 @@
 - [Address](https://componenten.overheid.nl/components/detail/address.html) = [Address](https://github.com/frameless/gemeentevoorbeeld.nl/blob/main/packages/next-templates/src/components/Address.tsx)
 - [A-Z lijst](https://componenten.overheid.nl/components/detail/az.html) = [Index character navigation](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-index-char-nav--docs)
 - [Alert](https://componenten.overheid.nl/components/detail/alert--default.html) = not quite de [Alert](https://nldesignsystem.nl/alert) van NL Design System. Het is meer een banner, zoals [Preview Alert](https://github.com/frameless/strapi/blob/ec6a1c696b7b1f79d3b99f4c932570ff14fe463d/packages/ui/src/components/PreviewAlert/index.tsx#L17)
+- [Artikel hoofd](https://componenten.overheid.nl/components/detail/article-header.html) = uniek!
+- [Banner](https://componenten.overheid.nl/components/detail/banner.html) = ?
+- [Bar](https://componenten.overheid.nl/components/detail/bar.html) = ?
+- [Beeldelement](https://componenten.overheid.nl/components/detail/beeldelement.html) = ?
+- [Blok](https://componenten.overheid.nl/components/detail/block--default.html) = Card?
+- [Blokken](https://componenten.overheid.nl/components/detail/block-cards.html) = Card layout?
+- [Blok indent](https://componenten.overheid.nl/components/detail/block-indent--default.html) = ?
+- [Blok inhoud](https://componenten.overheid.nl/components/detail/block-info--default.html) = ?
+- [Blok search](https://componenten.overheid.nl/components/detail/block-search.html) = TODO: Search form
+- [Blockquote](https://componenten.overheid.nl/components/detail/blockquote--default.html) = [Blockquote](https://nldesignsystem.nl/blockquote)
+- [Button](https://componenten.overheid.nl/components/detail/button--default.html) = [Button](https://nldesignsystem.nl/button)
+  - [Button text](https://componenten.overheid.nl/components/detail/button--text.html) = [Button that looks like a link](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-link-button--docs)
+  - [Button text inline](https://componenten.overheid.nl/components/detail/button--text-inline.html) = [Button that looks like a link](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-link-button--docs) `<ButtonLink inline />`
+- [Button bar](https://componenten.overheid.nl/components/detail/buttonbar--default.html) = ?
+- [Button switch](https://componenten.overheid.nl/components/detail/buttonswitch--default.html) = TODO: Toggle button group + [pressed button](https://nldesignsystem.nl/button/)
+- [Card](https://componenten.overheid.nl/components/detail/card--default.html) = Card
+- [Characteristic](https://componenten.overheid.nl/components/detail/characteristic.html) = [Data badge](https://nldesignsystem.nl/data-badge)?
+- [Code](https://componenten.overheid.nl/components/detail/code.html) = [Code](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-code--docs)
+- [Collapsible](https://componenten.overheid.nl/components/detail/collapsible--default.html) = [TODO: Details](https://github.com/nl-design-system/backlog/issues/276)?
+- [Kleuren](https://componenten.overheid.nl/components/detail/colors.html) = [Color sample](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-color-sample--docs) + text?
+- [Data overview](https://componenten.overheid.nl/components/detail/data-overview.html) = [Summary list](https://nldesignsystem.nl/summary-list/)
+- [Definition list](https://componenten.overheid.nl/components/detail/definitionlist--default.html) = [Description list](https://nldesignsystem.nl/description-list)
+- [del-ins](https://componenten.overheid.nl/components/detail/del-ins--default.html) = TODO
+- [Document banner](https://componenten.overheid.nl/components/detail/document-banner.html) = ?
+- [Facet](https://componenten.overheid.nl/components/detail/facet.html) = [Form field radio group option](https://nldesignsystem.nl/radio-group/) + [Number badge](https://nldesignsystem.nl/number-badge) + TODO: layout?
+- [Facet link group](https://componenten.overheid.nl/components/detail/facetlinkgroup.html) = ?
+- [Figure](https://componenten.overheid.nl/components/detail/figure--default.html) = [Figure](https://nldesignsystem.nl/figure/)
+- [Filter bar](https://componenten.overheid.nl/components/detail/filterbar.html) = ?
+- [Footnote](https://componenten.overheid.nl/components/detail/footnote--default.html) = TODO
+- Heading
+  - [Default](https://componenten.overheid.nl/components/detail/heading--default.html) = [Heading 1](https://nldesignsystem.nl/heading-1/)
+  - [h2](https://componenten.overheid.nl/components/detail/heading--h2.html) = [Heading 2](https://nldesignsystem.nl/heading-2/)
+  - [h3](https://componenten.overheid.nl/components/detail/heading--h3.html) = [Heading 3](https://nldesignsystem.nl/heading-3/)
+  - [h4](https://componenten.overheid.nl/components/detail/heading--h4.html) = [Heading 4](https://nldesignsystem.nl/heading-4/)
+  - [Preheader](https://componenten.overheid.nl/components/detail/heading--preheader.html) = [Pre-heading](https://nldesignsystem.nl/pre-heading/)
+- [Footnote](https://componenten.overheid.nl/components/detail/heading-permalink.html) = ?
+- [Highlight](https://componenten.overheid.nl/components/detail/highlight.html) = [Mark](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-mark--docs)
+- [Hoe blok](https://componenten.overheid.nl/components/detail/homepage-block--hoe-blok.html) = ?
+- [Gerelateerd blok](https://componenten.overheid.nl/components/detail/homepage-block--related.html)
 - [Footer](https://componenten.overheid.nl/components/detail/footer.html) = - [Page footer](https://nldesignsystem.nl/page-footer) + [Column layout](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-column-layout--docs) + [Link list](https://nldesignsystem.nl/link-list)
+- [Identity](https://componenten.overheid.nl/components/detail/identity.html) = ? — gerelateerd aan [Avatar](https://nldesignsystem.nl/avatar) misschien?
+- [Jumbotron](https://componenten.overheid.nl/components/detail/jumbotron--default.html) = ?
+- [Label](https://componenten.overheid.nl/components/detail/label--default.html) = [Data badge](https://nldesignsystem.nl/data-badge/)
+- [Link](https://componenten.overheid.nl/components/detail/link--default.html) = [Link](https://nldesignsystem.nl/link/)
+  - [Externe link](https://componenten.overheid.nl/components/detail/link--extern-(auto).html) = TODO: [Externe link](https://github.com/nl-design-system/rijkshuisstijl-community/issues?q=is%3Aissue+is%3Aopen+externe+) of `<Link external>text <Icon/></Link>`
+- Lijsten
+  - [Default lijst](https://componenten.overheid.nl/components/detail/list--default.html) = [Unordered list](https://nldesignsystem.nl/unordered-list/)
+  - [Ordered](https://componenten.overheid.nl/components/detail/list--ordered.html) = [Ordered list](https://nldesignsystem.nl/ordered-list/)
+  - [Unstyled](https://componenten.overheid.nl/components/detail/list--unstyled.html) = ?
+  - [Inline](https://componenten.overheid.nl/components/detail/list--inline.html) = ?
+  - [Linklist](https://componenten.overheid.nl/components/detail/list--linklist.html) = [Link list](https://nldesignsystem.nl/link-list/)
+  - [Facetlijst](https://componenten.overheid.nl/components/detail/list--facetlist.html) = ?
+  - [Alfabet](https://componenten.overheid.nl/components/detail/list--alphabet.html) = [Index character navigation](https://nl-design-system.github.io/utrecht/storybook-css/?path=/docs/css-index-char-nav--docs)
+  - [Relatielijst](https://componenten.overheid.nl/components/detail/list--relationlist.html) = ?
+  - [Wettenlijst](https://componenten.overheid.nl/components/detail/list--law-list.html) = ?
+  - [Wettenlijst unordered](https://componenten.overheid.nl/components/detail/list--law-list-unordered.html) = ?
+  - [Legenda](https://componenten.overheid.nl/components/detail/list--legenda.html) = TODO: `<dl>` + [Color sample](https://nl-design-system.github.io/utrecht/storybook-react/?path=/docs/react-color-sample--docs)
+  - [Lower alpha](https://componenten.overheid.nl/components/detail/list--lower-alpha.html) = ?
+  - [Lower roman](https://componenten.overheid.nl/components/detail/list--lower-roman.html) = ?
+  - [Upper alpha](https://componenten.overheid.nl/components/detail/list--upper-alpha.html) = ?
+  - [Upper roman](https://componenten.overheid.nl/components/detail/list--upper-roman.html) = ?
+  - [Custom](https://componenten.overheid.nl/components/detail/list--custom.html) = uniek! TODO
 - [Row component](https://componenten.overheid.nl/components/detail/row.html) = [Heading group](https://nldesignsystem.nl/heading-group/) + [Pre-heading](https://nldesignsystem.nl/pre-heading/)
 - [Row heading](https://componenten.overheid.nl/components/detail/row-heading.html) = ["Inline" heading group](https://github.com/nl-design-system/documentatie/blob/main/src/components/InlineHeadingGroup.tsx#L9)
